@@ -249,5 +249,7 @@ Staff: check-in and pour prep."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
